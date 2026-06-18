@@ -1,0 +1,22 @@
+https://github.com/occbrondoreymund-hue/Dark-mode.git
+
+cd Dark-mode
+
+composer install
+
+npm install
+
+ // .env
+php artisan key:generate
+
+//database
+DB_DATABASE=name
+DB_USERNAME=root
+DB_PASSWORD=
+
+php artisan migrate
+npm run build
+
+php artisan serve
+php artisan reverb:start
+npm run dev
